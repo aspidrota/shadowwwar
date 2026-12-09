@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "shadowwar:block/operations_board"
+    }
+  }
+}

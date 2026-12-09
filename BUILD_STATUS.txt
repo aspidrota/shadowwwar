@@ -1,0 +1,20 @@
+SHADOW WAR BUILD STATUS
+
+Project version: 0.2.0
+Minecraft target: Java Edition 1.21.4
+Mod loader: Fabric
+Java toolchain: 21
+Fabric Loom: 1.9.2
+Fabric API: 0.119.2+1.21.4
+Yarn mappings: 1.21.4+build.8
+
+Changes in 0.2.0:
+- Replaced Temiz's entity texture with the newest user-supplied 64x64 skin.
+- Added formatted chat dialogue panels and quest objective panels.
+- Expanded recruit prologue with supply-cache and equipment-inspection stages.
+- Added Supply Cache, Training Post and Operations Board blocks.
+- Added supply order, field kit and training report quest items.
+- Added /shadowwar reset.
+
+An online GitHub Actions workflow is included at .github/workflows/build.yml.
+A compiled JAR is NOT included. Gradle and the Minecraft/Fabric dependencies could not be downloaded in this environment, so compilation and in-game behavior remain unverified.

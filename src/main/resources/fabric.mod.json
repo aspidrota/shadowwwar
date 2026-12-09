@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "shadowwar",
+  "version": "${version}",
+  "name": "Shadow War",
+  "description": "A story-driven Santian recruitment campaign with Temiz Harrier, quest systems and the White Throne headquarters.",
+  "authors": ["Mortisona", "Shadow War project"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.mortisona.shadowwar.ShadowWarMod"],
+    "client": ["com.mortisona.shadowwar.client.ShadowWarClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

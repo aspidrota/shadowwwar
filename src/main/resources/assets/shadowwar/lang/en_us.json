@@ -1,0 +1,16 @@
+{
+  "item.shadowwar.recruit_badge": "Recruit Badge",
+  "item.shadowwar.personnel_dossier": "Personnel Dossier",
+  "item.shadowwar.signal_key": "Signal Tower Key",
+  "item.shadowwar.signal_report": "Signal Record",
+  "item.shadowwar.supply_order": "Supply Order",
+  "item.shadowwar.field_kit": "Field Kit",
+  "item.shadowwar.training_report": "Training Inspection Report",
+  "item.shadowwar.commendation": "Shadow Army First Clearance",
+  "block.shadowwar.archive_terminal": "Archive Terminal",
+  "block.shadowwar.signal_console": "Signal Console",
+  "block.shadowwar.supply_cache": "Supply Cache",
+  "block.shadowwar.training_post": "Inspection Station",
+  "block.shadowwar.operations_board": "Operations Board",
+  "entity.shadowwar.temiz": "Temiz Harrier"
+}

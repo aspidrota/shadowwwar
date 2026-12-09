@@ -1,0 +1,16 @@
+{
+  "item.shadowwar.recruit_badge": "Жетон рекрута",
+  "item.shadowwar.personnel_dossier": "Личное дело",
+  "item.shadowwar.signal_key": "Ключ сигнальной башни",
+  "item.shadowwar.signal_report": "Запись сигнала",
+  "item.shadowwar.supply_order": "Приказ на выдачу",
+  "item.shadowwar.field_kit": "Полевой комплект",
+  "item.shadowwar.training_report": "Отчёт учебной проверки",
+  "item.shadowwar.commendation": "Первый допуск Теневой армии",
+  "block.shadowwar.archive_terminal": "Архивный терминал",
+  "block.shadowwar.signal_console": "Сигнальная консоль",
+  "block.shadowwar.supply_cache": "Склад снабжения",
+  "block.shadowwar.training_post": "Пункт проверки",
+  "block.shadowwar.operations_board": "Оперативная доска",
+  "entity.shadowwar.temiz": "Темиз Харриер"
+}
